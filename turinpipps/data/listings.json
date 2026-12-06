@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:38:52.236Z",
+  "updated_at": "2026-12-06T17:38:52.283Z",
   "verification": "Raccolta automatica: campi non verificati richiedono controllo sulla fonte; nessun contatto inviato.",
   "listings": [
     {
@@ -95,10 +95,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-05T17:38:54.135Z",
+      "availability_checked_at": "2026-12-06T17:38:52.283Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T17:38:54.135Z"
+      "availability_last_ok_at": "2026-12-06T17:38:52.283Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-solo-per-studenti-fuori-sede-comodo-al-politecnico-torino-422525.html",
@@ -111,7 +111,7 @@
       "private_status": "source",
       "expenses": "Spese condominiali incluse · utenze da chiarire",
       "seen": "2026-09-15",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "source_updated": "2026-09-15",
       "property_type": "Bilocale · intero alloggio · studenti",
       "price_history": [
@@ -121,10 +121,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-05T17:38:54.135Z",
+      "availability_checked_at": "2026-12-06T17:38:52.283Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T17:38:54.135Z"
+      "availability_last_ok_at": "2026-12-06T17:38:52.283Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-arredato-torino-271099.html",
@@ -147,10 +147,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-05T17:38:54.135Z",
+      "availability_checked_at": "2026-12-06T17:38:52.283Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T17:38:54.135Z"
+      "availability_last_ok_at": "2026-12-06T17:38:52.283Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-arredato-torino-200568.html",
@@ -385,7 +385,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-05T23:38:52.449Z",
       "availability_state": "online_alla_verifica",
@@ -404,7 +404,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-05T23:38:52.449Z",
       "availability_state": "online_alla_verifica",
@@ -486,7 +486,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T05:38:52.150Z",
       "availability_state": "online_alla_verifica",
@@ -505,7 +505,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T05:38:52.150Z",
       "availability_state": "online_alla_verifica",
@@ -544,7 +544,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T05:38:52.150Z",
       "availability_state": "online_alla_verifica",
@@ -617,7 +617,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-20T17:38:52.570Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T11:38:52.236Z",
       "availability_state": "online_alla_verifica",
@@ -761,7 +761,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-24T17:38:52.069Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T11:38:52.236Z",
       "availability_state": "online_alla_verifica",
@@ -795,12 +795,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-25T23:38:52.679Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-05T11:38:52.308Z",
+      "availability_checked_at": "2026-12-06T17:38:52.283Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T11:38:52.308Z"
+      "availability_last_ok_at": "2026-12-06T17:38:52.283Z"
     },
     {
       "url": "https://www.subito.it/appartamenti/appartamento-arredato-zona-cenisia-torino-669765191.htm",
@@ -964,12 +964,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-03T17:38:52.579Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-05T17:38:54.135Z",
+      "availability_checked_at": "2026-12-06T17:38:52.283Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T17:38:54.135Z"
+      "availability_last_ok_at": "2026-12-06T17:38:52.283Z"
     },
     {
       "url": "https://www.subito.it/appartamenti/splendido-appartamento-crocetta-spese-incluse-torino-670605052.htm",
@@ -1013,7 +1013,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-06T11:38:52.236Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert"
     },
     {
@@ -1028,7 +1028,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-06T11:38:52.236Z",
-      "last_seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T17:38:52.283Z",
       "origin": "automatic_alert"
     }
   ]
