@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:38:52.150Z",
+  "updated_at": "2026-12-06T11:38:52.236Z",
   "verification": "Raccolta automatica: campi non verificati richiedono controllo sulla fonte; nessun contatto inviato.",
   "listings": [
     {
@@ -111,7 +111,7 @@
       "private_status": "source",
       "expenses": "Spese condominiali incluse · utenze da chiarire",
       "seen": "2026-09-15",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "source_updated": "2026-09-15",
       "property_type": "Bilocale · intero alloggio · studenti",
       "price_history": [
@@ -385,7 +385,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-05T23:38:52.449Z",
       "availability_state": "online_alla_verifica",
@@ -404,7 +404,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-05T23:38:52.449Z",
       "availability_state": "online_alla_verifica",
@@ -486,7 +486,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T05:38:52.150Z",
       "availability_state": "online_alla_verifica",
@@ -505,7 +505,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T05:38:52.150Z",
       "availability_state": "online_alla_verifica",
@@ -544,7 +544,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T05:38:52.150Z",
       "availability_state": "online_alla_verifica",
@@ -565,10 +565,10 @@
       "seen": "2026-11-19T11:38:52.787Z",
       "last_seen": "2026-11-25T17:38:52.714Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-05T05:38:52.489Z",
+      "availability_checked_at": "2026-12-06T11:38:52.236Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T05:38:52.489Z"
+      "availability_last_ok_at": "2026-12-06T11:38:52.236Z"
     },
     {
       "url": "https://www.immobiliare.it/annunci/134852307",
@@ -599,7 +599,7 @@
       "seen": "2026-11-19T17:38:53.464Z",
       "last_seen": "2026-11-24T11:38:52.504Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-05T11:38:52.308Z",
+      "availability_checked_at": "2026-12-06T11:38:52.236Z",
       "availability_state": "verifica_non_conclusiva",
       "availability_consecutive_missing": 0,
       "availability_last_ok_at": "2026-11-24T11:38:52.504Z",
@@ -617,12 +617,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-20T17:38:52.570Z",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-05T11:38:52.308Z",
+      "availability_checked_at": "2026-12-06T11:38:52.236Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T11:38:52.308Z",
+      "availability_last_ok_at": "2026-12-06T11:38:52.236Z",
       "availability_last_http": 302
     },
     {
@@ -699,10 +699,10 @@
       "seen": "2026-11-23T17:38:52.425Z",
       "last_seen": "2026-11-24T11:38:52.504Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-05T11:38:52.308Z",
+      "availability_checked_at": "2026-12-06T11:38:52.236Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T11:38:52.308Z"
+      "availability_last_ok_at": "2026-12-06T11:38:52.236Z"
     },
     {
       "url": "https://www.subito.it/appartamenti/appartamento-torino-cod-rif-3397057arg-torino-669515078.htm",
@@ -761,12 +761,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-24T17:38:52.069Z",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-05T11:38:52.308Z",
+      "availability_checked_at": "2026-12-06T11:38:52.236Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T11:38:52.308Z"
+      "availability_last_ok_at": "2026-12-06T11:38:52.236Z"
     },
     {
       "url": "https://www.casa.it/immobili/55281085",
@@ -795,7 +795,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-25T23:38:52.679Z",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-05T11:38:52.308Z",
       "availability_state": "online_alla_verifica",
@@ -964,7 +964,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-03T17:38:52.579Z",
-      "last_seen": "2026-12-06T05:38:52.150Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-05T17:38:54.135Z",
       "availability_state": "online_alla_verifica",
@@ -999,6 +999,36 @@
       "property_type": "",
       "seen": "2026-12-04T23:38:52.349Z",
       "last_seen": "2026-12-05T17:38:54.135Z",
+      "origin": "automatic_alert"
+    },
+    {
+      "url": "https://www.subito.it/appartamenti/quadrilocale-cit-turin-torino-670829329.htm",
+      "title": "INQUILINO DIRETTO - QUADRILOCALE CIT TURIN - Appartamenti In affitto a Torino",
+      "description": "Nuovo link da ricerca pubblica o avviso email. Prezzo, zona, privato e disponibilità da verificare.",
+      "price": 0,
+      "zone": "Cit Turin",
+      "sqm": 0,
+      "source": "subito.it · Google Alerts RSS",
+      "private_status": "unverified",
+      "expenses": "",
+      "property_type": "",
+      "seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
+      "origin": "automatic_alert"
+    },
+    {
+      "url": "https://www.subito.it/appartamenti/3-locali-a-torino-torino-670813227.htm",
+      "title": "Subito - Tecnocasa - IMMOBILIARE CIT TURIN sas - 3 LOCALI A TORINO",
+      "description": "Nuovo link da ricerca pubblica o avviso email. Prezzo, zona, privato e disponibilità da verificare.",
+      "price": 0,
+      "zone": "Cit Turin",
+      "sqm": 0,
+      "source": "subito.it · Google Alerts RSS",
+      "private_status": "unverified",
+      "expenses": "",
+      "property_type": "",
+      "seen": "2026-12-06T11:38:52.236Z",
+      "last_seen": "2026-12-06T11:38:52.236Z",
       "origin": "automatic_alert"
     }
   ]
