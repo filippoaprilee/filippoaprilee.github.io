@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:38:52.283Z",
+  "updated_at": "2026-12-06T23:38:52.631Z",
   "verification": "Raccolta automatica: campi non verificati richiedono controllo sulla fonte; nessun contatto inviato.",
   "listings": [
     {
@@ -111,7 +111,7 @@
       "private_status": "source",
       "expenses": "Spese condominiali incluse · utenze da chiarire",
       "seen": "2026-09-15",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "source_updated": "2026-09-15",
       "property_type": "Bilocale · intero alloggio · studenti",
       "price_history": [
@@ -173,10 +173,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-05T17:38:54.135Z",
+      "availability_checked_at": "2026-12-06T23:38:52.631Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T17:38:54.135Z"
+      "availability_last_ok_at": "2026-12-06T23:38:52.631Z"
     },
     {
       "url": "https://www.clickcase.it/disponibile-appartamento-torino-387546.html",
@@ -192,10 +192,10 @@
       "last_seen": "2026-11-12T09:20:00Z",
       "source_updated": "2026-10-27",
       "property_type": "Bilocale · canone da chiedere",
-      "availability_checked_at": "2026-12-05T23:38:52.449Z",
+      "availability_checked_at": "2026-12-06T23:38:52.631Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T23:38:52.449Z"
+      "availability_last_ok_at": "2026-12-06T23:38:52.631Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-arredato-torino-415406.html",
@@ -211,10 +211,10 @@
       "last_seen": "2026-11-12T09:20:00Z",
       "source_updated": "2026-07-18",
       "property_type": "Bilocale · transitorio · prezzo incerto",
-      "availability_checked_at": "2026-12-05T23:38:52.449Z",
+      "availability_checked_at": "2026-12-06T23:38:52.631Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T23:38:52.449Z"
+      "availability_last_ok_at": "2026-12-06T23:38:52.631Z"
     },
     {
       "url": "https://www.immobiliare.it/annunci/133448718/",
@@ -367,7 +367,7 @@
       "seen": "2026-11-13T11:12:09.571Z",
       "last_seen": "2026-12-03T17:38:52.579Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-05T23:38:52.449Z",
+      "availability_checked_at": "2026-12-06T23:38:52.631Z",
       "availability_state": "verifica_non_conclusiva",
       "availability_consecutive_missing": 0,
       "availability_last_ok_at": "2026-12-02T23:38:52.518Z",
@@ -385,12 +385,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-05T23:38:52.449Z",
+      "availability_checked_at": "2026-12-06T23:38:52.631Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-05T23:38:52.449Z"
+      "availability_last_ok_at": "2026-12-06T23:38:52.631Z"
     },
     {
       "url": "https://www.clickcase.it/mini-loft-bilocale-su-due-livelli-con-ascensore-torino-423014.html",
@@ -404,7 +404,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-05T23:38:52.449Z",
       "availability_state": "online_alla_verifica",
@@ -486,7 +486,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T05:38:52.150Z",
       "availability_state": "online_alla_verifica",
@@ -505,7 +505,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T05:38:52.150Z",
       "availability_state": "online_alla_verifica",
@@ -544,7 +544,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T05:38:52.150Z",
       "availability_state": "online_alla_verifica",
@@ -617,7 +617,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-20T17:38:52.570Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T11:38:52.236Z",
       "availability_state": "online_alla_verifica",
@@ -761,7 +761,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-24T17:38:52.069Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T11:38:52.236Z",
       "availability_state": "online_alla_verifica",
@@ -795,7 +795,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-25T23:38:52.679Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T17:38:52.283Z",
       "availability_state": "online_alla_verifica",
@@ -964,7 +964,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-03T17:38:52.579Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-06T17:38:52.283Z",
       "availability_state": "online_alla_verifica",
@@ -1013,7 +1013,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-06T11:38:52.236Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert"
     },
     {
@@ -1028,7 +1028,37 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-06T11:38:52.236Z",
-      "last_seen": "2026-12-06T17:38:52.283Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
+      "origin": "automatic_alert"
+    },
+    {
+      "url": "https://www.subito.it/appartamenti/3-locali-a-torino-torino-670813161.htm",
+      "title": "Cenisia Re D.I. - 3 LOCALI A TORINO - Appartamenti In affitto a Torino - Subito",
+      "description": "Nuovo link da ricerca pubblica o avviso email. Prezzo, zona, privato e disponibilità da verificare.",
+      "price": 0,
+      "zone": "Cenisia",
+      "sqm": 0,
+      "source": "subito.it · Google Alerts RSS",
+      "private_status": "unverified",
+      "expenses": "",
+      "property_type": "",
+      "seen": "2026-12-06T23:38:52.631Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
+      "origin": "automatic_alert"
+    },
+    {
+      "url": "https://www.subito.it/appartamenti/3-locali-a-torino-torino-670813191.htm",
+      "title": "Cenisia Re D.I. - 3 LOCALI A TORINO - Appartamenti In affitto a Torino - Subito",
+      "description": "Nuovo link da ricerca pubblica o avviso email. Prezzo, zona, privato e disponibilità da verificare.",
+      "price": 0,
+      "zone": "Cenisia",
+      "sqm": 0,
+      "source": "subito.it · Google Alerts RSS",
+      "private_status": "unverified",
+      "expenses": "",
+      "property_type": "",
+      "seen": "2026-12-06T23:38:52.631Z",
+      "last_seen": "2026-12-06T23:38:52.631Z",
       "origin": "automatic_alert"
     }
   ]
