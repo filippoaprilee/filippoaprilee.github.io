@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:38:52.930Z",
+  "updated_at": "2026-12-08T23:38:53.255Z",
   "verification": "Raccolta automatica: campi non verificati richiedono controllo sulla fonte; nessun contatto inviato.",
   "listings": [
     {
@@ -111,7 +111,7 @@
       "private_status": "source",
       "expenses": "Spese condominiali incluse · utenze da chiarire",
       "seen": "2026-09-15",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "source_updated": "2026-09-15",
       "property_type": "Bilocale · intero alloggio · studenti",
       "price_history": [
@@ -121,10 +121,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-07T17:38:52.850Z",
+      "availability_checked_at": "2026-12-08T23:38:53.255Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-07T17:38:52.850Z"
+      "availability_last_ok_at": "2026-12-08T23:38:53.255Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-arredato-torino-271099.html",
@@ -147,10 +147,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-07T23:38:52.329Z",
+      "availability_checked_at": "2026-12-08T23:38:53.255Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-07T23:38:52.329Z"
+      "availability_last_ok_at": "2026-12-08T23:38:53.255Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-arredato-torino-200568.html",
@@ -173,10 +173,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-07T23:38:52.329Z",
+      "availability_checked_at": "2026-12-08T23:38:53.255Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-07T23:38:52.329Z"
+      "availability_last_ok_at": "2026-12-08T23:38:53.255Z"
     },
     {
       "url": "https://www.clickcase.it/disponibile-appartamento-torino-387546.html",
@@ -192,10 +192,10 @@
       "last_seen": "2026-11-12T09:20:00Z",
       "source_updated": "2026-10-27",
       "property_type": "Bilocale · canone da chiedere",
-      "availability_checked_at": "2026-12-07T23:38:52.329Z",
+      "availability_checked_at": "2026-12-08T23:38:53.255Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-07T23:38:52.329Z"
+      "availability_last_ok_at": "2026-12-08T23:38:53.255Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-arredato-torino-415406.html",
@@ -211,10 +211,10 @@
       "last_seen": "2026-11-12T09:20:00Z",
       "source_updated": "2026-07-18",
       "property_type": "Bilocale · transitorio · prezzo incerto",
-      "availability_checked_at": "2026-12-07T23:38:52.329Z",
+      "availability_checked_at": "2026-12-08T23:38:53.255Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-07T23:38:52.329Z"
+      "availability_last_ok_at": "2026-12-08T23:38:53.255Z"
     },
     {
       "url": "https://www.immobiliare.it/annunci/133448718/",
@@ -385,7 +385,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T05:38:52.393Z",
       "availability_state": "online_alla_verifica",
@@ -404,7 +404,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T05:38:52.393Z",
       "availability_state": "online_alla_verifica",
@@ -486,7 +486,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T05:38:52.393Z",
       "availability_state": "online_alla_verifica",
@@ -505,7 +505,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T05:38:52.393Z",
       "availability_state": "online_alla_verifica",
@@ -544,7 +544,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T11:38:55.481Z",
       "availability_state": "online_alla_verifica",
@@ -617,7 +617,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-20T17:38:52.570Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T11:38:55.481Z",
       "availability_state": "online_alla_verifica",
@@ -761,7 +761,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-24T17:38:52.069Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T17:38:52.930Z",
       "availability_state": "online_alla_verifica",
@@ -795,7 +795,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-25T23:38:52.679Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T17:38:52.930Z",
       "availability_state": "online_alla_verifica",
@@ -964,7 +964,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-03T17:38:52.579Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T17:38:52.930Z",
       "availability_state": "online_alla_verifica",
@@ -1088,7 +1088,37 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-08T11:38:55.481Z",
-      "last_seen": "2026-12-08T17:38:52.930Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
+      "origin": "automatic_alert"
+    },
+    {
+      "url": "https://www.casa.it/immobili/55270357",
+      "title": "Ufficio in Affitto in Via Torino 105 a Venezia - 50mq - Casa.it",
+      "description": "Nuovo link da ricerca pubblica o avviso email. Prezzo, zona, privato e disponibilità da verificare.",
+      "price": 0,
+      "zone": "",
+      "sqm": 0,
+      "source": "casa.it · Google Alerts RSS",
+      "private_status": "unverified",
+      "expenses": "",
+      "property_type": "",
+      "seen": "2026-12-08T23:38:53.255Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
+      "origin": "automatic_alert"
+    },
+    {
+      "url": "https://www.casa.it/immobili/55270514",
+      "title": "Ufficio in Affitto in Via Torino 105 a Venezia - 45mq - Casa.it",
+      "description": "Nuovo link da ricerca pubblica o avviso email. Prezzo, zona, privato e disponibilità da verificare.",
+      "price": 0,
+      "zone": "",
+      "sqm": 0,
+      "source": "casa.it · Google Alerts RSS",
+      "private_status": "unverified",
+      "expenses": "",
+      "property_type": "",
+      "seen": "2026-12-08T23:38:53.255Z",
+      "last_seen": "2026-12-08T23:38:53.255Z",
       "origin": "automatic_alert"
     }
   ]
