@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:38:52.393Z",
+  "updated_at": "2026-12-08T11:38:55.481Z",
   "verification": "Raccolta automatica: campi non verificati richiedono controllo sulla fonte; nessun contatto inviato.",
   "listings": [
     {
@@ -111,7 +111,7 @@
       "private_status": "source",
       "expenses": "Spese condominiali incluse · utenze da chiarire",
       "seen": "2026-09-15",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "source_updated": "2026-09-15",
       "property_type": "Bilocale · intero alloggio · studenti",
       "price_history": [
@@ -385,7 +385,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T05:38:52.393Z",
       "availability_state": "online_alla_verifica",
@@ -404,7 +404,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T05:38:52.393Z",
       "availability_state": "online_alla_verifica",
@@ -486,7 +486,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T05:38:52.393Z",
       "availability_state": "online_alla_verifica",
@@ -505,7 +505,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-08T05:38:52.393Z",
       "availability_state": "online_alla_verifica",
@@ -526,10 +526,10 @@
       "seen": "2026-11-19T11:38:52.787Z",
       "last_seen": "2026-11-20T11:38:52.501Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-07T05:38:52.724Z",
+      "availability_checked_at": "2026-12-08T11:38:55.481Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-07T05:38:52.724Z",
+      "availability_last_ok_at": "2026-12-08T11:38:55.481Z",
       "availability_last_http": 302
     },
     {
@@ -544,12 +544,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-07T11:38:52.989Z",
+      "availability_checked_at": "2026-12-08T11:38:55.481Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-07T11:38:52.989Z"
+      "availability_last_ok_at": "2026-12-08T11:38:55.481Z"
     },
     {
       "url": "https://www.clickcase.it/camera-doppia-per-due-ragazze-ampia-e-luminosa-torino-421915.html",
@@ -565,10 +565,10 @@
       "seen": "2026-11-19T11:38:52.787Z",
       "last_seen": "2026-11-25T17:38:52.714Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-07T11:38:52.989Z",
+      "availability_checked_at": "2026-12-08T11:38:55.481Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-07T11:38:52.989Z"
+      "availability_last_ok_at": "2026-12-08T11:38:55.481Z"
     },
     {
       "url": "https://www.immobiliare.it/annunci/134852307",
@@ -599,7 +599,7 @@
       "seen": "2026-11-19T17:38:53.464Z",
       "last_seen": "2026-11-24T11:38:52.504Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-07T11:38:52.989Z",
+      "availability_checked_at": "2026-12-08T11:38:55.481Z",
       "availability_state": "verifica_non_conclusiva",
       "availability_consecutive_missing": 0,
       "availability_last_ok_at": "2026-11-24T11:38:52.504Z",
@@ -617,12 +617,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-20T17:38:52.570Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-07T11:38:52.989Z",
+      "availability_checked_at": "2026-12-08T11:38:55.481Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-07T11:38:52.989Z",
+      "availability_last_ok_at": "2026-12-08T11:38:55.481Z",
       "availability_last_http": 302
     },
     {
@@ -761,7 +761,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-24T17:38:52.069Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-07T17:38:52.850Z",
       "availability_state": "online_alla_verifica",
@@ -795,7 +795,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-25T23:38:52.679Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-07T17:38:52.850Z",
       "availability_state": "online_alla_verifica",
@@ -964,7 +964,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-03T17:38:52.579Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-07T17:38:52.850Z",
       "availability_state": "online_alla_verifica",
@@ -1073,7 +1073,22 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-07T23:38:52.329Z",
-      "last_seen": "2026-12-08T05:38:52.393Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
+      "origin": "automatic_alert"
+    },
+    {
+      "url": "https://www.subito.it/appartamenti/via-pinelli-cit-turin-grazioso-bilocale-torino-671067234.htm",
+      "title": "VIA PINELLI CIT TURIN GRAZIOSO BILOCALE - Appartamenti In affitto a Torino - Subito",
+      "description": "Nuovo link da ricerca pubblica o avviso email. Prezzo, zona, privato e disponibilità da verificare.",
+      "price": 0,
+      "zone": "Cit Turin",
+      "sqm": 0,
+      "source": "subito.it · Google Alerts RSS",
+      "private_status": "unverified",
+      "expenses": "",
+      "property_type": "",
+      "seen": "2026-12-08T11:38:55.481Z",
+      "last_seen": "2026-12-08T11:38:55.481Z",
       "origin": "automatic_alert"
     }
   ]
