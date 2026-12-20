@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:38:53.257Z",
+  "updated_at": "2026-12-20T17:38:52.148Z",
   "verification": "Raccolta automatica: campi non verificati richiedono controllo sulla fonte; nessun contatto inviato.",
   "listings": [
     {
@@ -95,10 +95,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-19T11:38:52.335Z",
+      "availability_checked_at": "2026-12-20T17:38:52.148Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-19T11:38:52.335Z"
+      "availability_last_ok_at": "2026-12-20T17:38:52.148Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-solo-per-studenti-fuori-sede-comodo-al-politecnico-torino-422525.html",
@@ -111,7 +111,7 @@
       "private_status": "source",
       "expenses": "Spese condominiali incluse · utenze da chiarire",
       "seen": "2026-09-15",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "source_updated": "2026-09-15",
       "property_type": "Bilocale · intero alloggio · studenti",
       "price_history": [
@@ -121,10 +121,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-19T17:38:54.795Z",
+      "availability_checked_at": "2026-12-20T17:38:52.148Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-19T17:38:54.795Z"
+      "availability_last_ok_at": "2026-12-20T17:38:52.148Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-arredato-torino-271099.html",
@@ -147,10 +147,11 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-19T17:38:54.795Z",
-      "availability_state": "online_alla_verifica",
+      "availability_checked_at": "2026-12-20T17:38:52.148Z",
+      "availability_state": "verifica_non_conclusiva",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-19T17:38:54.795Z"
+      "availability_last_ok_at": "2026-12-19T17:38:54.795Z",
+      "availability_last_http": 301
     },
     {
       "url": "https://www.clickcase.it/bilocale-arredato-torino-200568.html",
@@ -173,10 +174,10 @@
           "source": "baseline archivio TurinPipps (nessuna variazione accertata)"
         }
       ],
-      "availability_checked_at": "2026-12-19T17:38:54.795Z",
+      "availability_checked_at": "2026-12-20T17:38:52.148Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-19T17:38:54.795Z"
+      "availability_last_ok_at": "2026-12-20T17:38:52.148Z"
     },
     {
       "url": "https://www.clickcase.it/disponibile-appartamento-torino-387546.html",
@@ -192,10 +193,10 @@
       "last_seen": "2026-11-12T09:20:00Z",
       "source_updated": "2026-10-27",
       "property_type": "Bilocale · canone da chiedere",
-      "availability_checked_at": "2026-12-19T17:38:54.795Z",
+      "availability_checked_at": "2026-12-20T17:38:52.148Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-19T17:38:54.795Z"
+      "availability_last_ok_at": "2026-12-20T17:38:52.148Z"
     },
     {
       "url": "https://www.clickcase.it/bilocale-arredato-torino-415406.html",
@@ -385,7 +386,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-19T23:38:52.355Z",
       "availability_state": "online_alla_verifica",
@@ -404,7 +405,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-19T23:38:52.355Z",
       "availability_state": "online_alla_verifica",
@@ -486,7 +487,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-19T23:38:52.355Z",
       "availability_state": "online_alla_verifica",
@@ -505,7 +506,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-20T05:38:52.765Z",
       "availability_state": "online_alla_verifica",
@@ -544,7 +545,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-20T05:38:52.765Z",
       "availability_state": "online_alla_verifica",
@@ -617,7 +618,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-20T17:38:52.570Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-20T11:38:53.257Z",
       "availability_state": "online_alla_verifica",
@@ -761,7 +762,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-24T17:38:52.069Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-20T11:38:53.257Z",
       "availability_state": "online_alla_verifica",
@@ -795,7 +796,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-25T23:38:52.679Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-20T11:38:53.257Z",
       "availability_state": "online_alla_verifica",
@@ -964,7 +965,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-03T17:38:52.579Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-20T11:38:53.257Z",
       "availability_state": "online_alla_verifica",
@@ -1328,7 +1329,22 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-20T05:38:52.765Z",
-      "last_seen": "2026-12-20T11:38:53.257Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
+      "origin": "automatic_alert"
+    },
+    {
+      "url": "https://www.subito.it/appartamenti/2-locali-a-torino-torino-672542788.htm",
+      "title": "2 LOCALI A TORINO - STUDIO CROCETTA SAS - Subito",
+      "description": "Nuovo link da ricerca pubblica o avviso email. Prezzo, zona, privato e disponibilità da verificare.",
+      "price": 0,
+      "zone": "Crocetta",
+      "sqm": 0,
+      "source": "subito.it · Google Alerts RSS",
+      "private_status": "unverified",
+      "expenses": "",
+      "property_type": "",
+      "seen": "2026-12-20T17:38:52.148Z",
+      "last_seen": "2026-12-20T17:38:52.148Z",
       "origin": "automatic_alert"
     }
   ]
