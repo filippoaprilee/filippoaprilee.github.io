@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:38:52.212Z",
+  "updated_at": "2026-12-24T05:38:52.179Z",
   "verification": "Raccolta automatica: campi non verificati richiedono controllo sulla fonte; nessun contatto inviato.",
   "listings": [
     {
@@ -111,7 +111,7 @@
       "private_status": "source",
       "expenses": "Spese condominiali incluse · utenze da chiarire",
       "seen": "2026-09-15",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "source_updated": "2026-09-15",
       "property_type": "Bilocale · intero alloggio · studenti",
       "price_history": [
@@ -386,12 +386,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-22T23:38:52.170Z",
+      "availability_checked_at": "2026-12-24T05:38:52.179Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-22T23:38:52.170Z"
+      "availability_last_ok_at": "2026-12-24T05:38:52.179Z"
     },
     {
       "url": "https://www.clickcase.it/mini-loft-bilocale-su-due-livelli-con-ascensore-torino-423014.html",
@@ -405,12 +405,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-13T11:12:09.571Z",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-23T05:38:52.468Z",
+      "availability_checked_at": "2026-12-24T05:38:52.179Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-23T05:38:52.468Z"
+      "availability_last_ok_at": "2026-12-24T05:38:52.179Z"
     },
     {
       "url": "https://www.subito.it/appartamenti/appartamento-torino-cod-rif-3394397vrg-torino-668153496.htm",
@@ -471,7 +471,7 @@
       "seen": "2026-11-19T11:38:52.787Z",
       "last_seen": "2026-11-19T11:38:52.787Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-23T05:38:52.468Z",
+      "availability_checked_at": "2026-12-24T05:38:52.179Z",
       "availability_last_http": 301,
       "availability_state": "verifica_non_conclusiva"
     },
@@ -487,12 +487,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-23T05:38:52.468Z",
+      "availability_checked_at": "2026-12-24T05:38:52.179Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-23T05:38:52.468Z"
+      "availability_last_ok_at": "2026-12-24T05:38:52.179Z"
     },
     {
       "url": "https://www.clickcase.it/camera-con-bagno-privato-torino-423697.html",
@@ -506,12 +506,12 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert",
-      "availability_checked_at": "2026-12-23T05:38:52.468Z",
+      "availability_checked_at": "2026-12-24T05:38:52.179Z",
       "availability_state": "online_alla_verifica",
       "availability_consecutive_missing": 0,
-      "availability_last_ok_at": "2026-12-23T05:38:52.468Z"
+      "availability_last_ok_at": "2026-12-24T05:38:52.179Z"
     },
     {
       "url": "https://www.clickcase.it/da-privato-posto-letto-per-maschi-torino-422215.html",
@@ -545,7 +545,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-19T11:38:52.787Z",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-23T11:38:52.628Z",
       "availability_state": "online_alla_verifica",
@@ -618,7 +618,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-20T17:38:52.570Z",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-23T11:38:52.628Z",
       "availability_state": "online_alla_verifica",
@@ -762,7 +762,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-24T17:38:52.069Z",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-23T17:38:52.303Z",
       "availability_state": "online_alla_verifica",
@@ -796,7 +796,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-11-25T23:38:52.679Z",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-23T17:38:52.303Z",
       "availability_state": "online_alla_verifica",
@@ -965,7 +965,7 @@
       "expenses": "",
       "property_type": "",
       "seen": "2026-12-03T17:38:52.579Z",
-      "last_seen": "2026-12-23T23:38:52.212Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert",
       "availability_checked_at": "2026-12-23T17:38:52.303Z",
       "availability_state": "online_alla_verifica",
@@ -1360,6 +1360,21 @@
       "property_type": "",
       "seen": "2026-12-22T23:38:52.170Z",
       "last_seen": "2026-12-23T17:38:52.303Z",
+      "origin": "automatic_alert"
+    },
+    {
+      "url": "https://www.subito.it/appartamenti/appartamento-torino-cod-rif-3402194vrg-torino-672772843.htm",
+      "title": "Appartamento Torino [Cod. rif 3402194VRG] - Subito",
+      "description": "Nuovo link da ricerca pubblica o avviso email. Prezzo, zona, privato e disponibilità da verificare.",
+      "price": 0,
+      "zone": "Crocetta",
+      "sqm": 0,
+      "source": "subito.it · Google Alerts RSS",
+      "private_status": "unverified",
+      "expenses": "",
+      "property_type": "",
+      "seen": "2026-12-24T05:38:52.179Z",
+      "last_seen": "2026-12-24T05:38:52.179Z",
       "origin": "automatic_alert"
     }
   ]
